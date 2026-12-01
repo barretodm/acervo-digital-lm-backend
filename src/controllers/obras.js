@@ -9,6 +9,7 @@ function normalizarObra(body) {
     largura_cm: Number(body.largura_cm),
     altura_cm: Number(body.altura_cm),
     profundidade_cm: body.tipo === "escultura" ? Number(body.profundidade_cm) : null,
+    valor: typeof body.valor === "string" ? body.valor.trim() || null : (body.valor ?? null),
   };
 }
 

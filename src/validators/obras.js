@@ -16,7 +16,7 @@ export function validarObra(dados) {
   }
 
   const ano = Number(dados.ano);
-  if (!Number.isInteger(ano) || ano < 1900 || ano > new Date().getFullYear()) {
+  if (!Number.isInteger(ano) || ano < 1 || ano > new Date().getFullYear()) {
     erros.push("Informe um ano válido.");
   }
 

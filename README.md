@@ -36,3 +36,4 @@ npm run dev
 ```
 
 A API sobe em `http://localhost:3333`. Configure `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY` e as credenciais SMTP no `.env`.
+Configure também `DATABASE_URL` com a connection string do PostgreSQL do Supabase usando o pooler em modo Transaction (Settings > Database > Connection pooling). Sem essa variável, o servidor não inicia.
